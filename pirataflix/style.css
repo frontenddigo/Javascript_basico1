@@ -1,0 +1,305 @@
+
+*{
+    box-sizing:border-box; /* largura inclui borda e padding */
+    margin:0; /* remove margens padrão */
+    padding:0; /* remove espaçamentos padrão */
+}
+
+:root{
+    --primary-color:rgb(247, 247, 247); /* cor principal */
+    --background-color:rgb(188, 214, 230); /* cor fundo */
+    --nav-color:rgb(0, 0, 0); /* cor menu */
+    --body-color: #ffffff,#ffe8d1,#fff3e8; /* cor extra */
+    --box-color:rgb(141, 170, 177);
+}
+
+nav{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--nav-color);
+    padding: 15px ;
+    justify-content: center;
+    gap: 45px;
+    display: flex;
+    
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--primary-color);
+    border-radius: 8px;
+    transition: 3s;
+}
+
+
+body{
+    background-color: var(--background-color); 
+
+}
+
+
+h2{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 15px;
+    margin-top: 45px;
+
+}
+
+p{
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.lista{
+    display: flex;
+    justify-content: center;
+    padding: 45px;
+}
+
+
+form{
+
+    width:80%;
+
+    max-width:800px;
+
+    margin:50px auto;
+
+    background:rgb(141, 170, 177);
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+    font-family:Arial,sans-serif;
+}
+
+
+/* Área dos grupos */
+fieldset{
+
+    border:none;
+
+    margin-bottom:25px;
+}
+
+
+/* Título dos grupos */
+legend{
+
+    font-size:1.2rem;
+
+    font-weight:bold;
+
+    color: var(--nav-color);
+
+    margin-bottom:20px;
+}
+
+
+/* Cada campo */
+.campo{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-bottom:15px;
+}
+
+
+/* Texto do label */
+label{
+
+    margin-bottom:8px;
+
+    font-weight:bold;
+
+    color: var(--nav-color);
+}
+
+
+/* Inputs */
+input,
+select,
+textarea{
+
+    width:100%;
+
+    padding:12px;
+
+    border:2px solid #e4e4e4;
+
+    border-radius:10px;
+
+    font-size:1rem;
+
+    transition:.3s;
+}
+
+
+/* Efeito ao clicar */
+input:focus,
+select:focus,
+textarea:focus{
+
+    outline:none;
+
+    border-color:var(--primary-color);
+
+    box-shadow:0 0 10px rgba(255,140,0,.3);
+}
+
+
+/* Botões */
+.botoes{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-top:25px;
+}
+
+
+/* Botões do formulário */
+.botoes button{
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:25px;
+
+    background:var(--nav-color);
+
+    color:white;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+
+/* Hover */
+.botoes button:hover{
+
+    transform:scale(1.05);
+}
+
+/*card*/
+#listafs{
+
+    margin:45px auto;
+
+    background:rgb(141, 170, 177);
+
+    padding:20px 10px 30px 10px;
+
+    border-radius:10px;
+
+    box-shadow:0 5px 20px  rgba(0,0,0,.1);
+
+    font-family:Arial,sans-serif;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 40px;
+
+    width: calc(44.44% - 40px);
+width: 90%;
+max-width: 1100px;
+
+}
+
+.btnex{
+   align-items: center;
+    
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:25px;
+
+    background:var(--nav-color);
+
+    color:white;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.btnex:hover{
+
+    transform:scale(1.05);
+}
+
+
+header{
+   background-image: url("/pirataflix/img/pirataflix.png");
+    background-size: cover;
+    background-position: center;
+    height: 100px; 
+}
+
+header h1{
+      text-align: center;
+    padding: 50px;
+}
+
+.listafs {
+ justify-content: center;
+
+}
+
+.tema {
+    background-color: #121212;
+    color: white;
+}
+
+.tema .listafs {
+    background-color: #1f1f1f;
+    color: white;
+    border: 1px solid #444;
+}
+
+.tema input,
+.tema select {
+    background-color: #2b2b2b;
+    color: white;
+    border: 1px solid #555;
+}
+
+.tema button {
+    background-color: #444;
+    color: white;
+}
+
+.tema #formlista{
+      background-color: #1f1f1f;
+    color: white;
+    border: 1px solid #444;
+}
+
+.tema #listafs{
+      background-color: #1f1f1f;
+    color: white;
+    border: 1px solid #444;
+
+}
+
+button.tema{
+    border-radius: 50%;
+}

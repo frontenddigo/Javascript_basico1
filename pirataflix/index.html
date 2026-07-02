@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt_br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pirataflix</title>
+</head>
+    <header>
+    <h1 id="titulo">Assista a filmes e series furando a logica do monopolio</h1>
+</header>
+<nav>
+    <button id="tema">🌙 Modo Noturno</button>
+    <a href="index.html">Inicio</a>
+    <a href="Filmes">Filmes</a>
+    <a href="series">Séries</a>
+    <a href="lista">Catálogo</a>
+</nav>
+<body>
+<h2>Cadastre seus filmes</h2>
+<p>Faça uma lista dos seus filmes favoritos, assim podemos sempre atualizar nosso catalogo.</p>
+<section class="lista">
+    <form id="formlista">
+        <fieldset>
+            <legend> 
+                Adicione seu Filme ou Série favorita.  
+            </legend>
+            <div class="campo">
+                    <label for="nome">
+                        Filme/Série
+                    </label>
+                    <input 
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Filme ou Série"
+                    required>                </div>
+               <div class="campo">
+    <label for="genero">Gênero</label>
+
+    <select id="genero" name="genero" required>
+        <option value="">Selecione um gênero</option>
+        <option value="Ação">Ação</option>
+        <option value="Aventura">Aventura</option>
+        <option value="Comédia">Comédia</option>
+        <option value="Drama">Drama</option>
+        <option value="Fantasia">Fantasia</option>
+        <option value="Ficção Científica">Ficção Científica</option>
+        <option value="Romance">Romance</option>
+        <option value="Suspense">Suspense</option>
+        <option value="Terror">Terror</option>
+    </select>
+</div>
+                    
+                    <div class="campo">
+                    <label for="ano">
+                       Ano de lançamento
+                    </label>
+                    <input 
+                    type="number"
+                    id="ano"
+                    name="ano"
+                    placeholder="Ex: 2026"
+                    required>                </div>
+                    </fieldset>
+<div class="botoes">
+    <button type="reset">
+        Limpar
+    </button>
+    <button type="submit">
+        Cadastrar Filme ou Série
+    </button>
+</div>
+</form>
+</section>
+
+
+<div id="listafs"></div>
+<p>Filmes e Séries cadastradas: <span id="contador">0</span>
+</p>
+
+
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+    <!--<button onclick="alterarTitulo()">Clique aqui</button>
+
+    <h1>Uma mensagem de esperança</h1>
+    <button onclick="mostrarMensagem()">Clique aqui</button>
+    <h1>Identifique-se</h1>
+    <input type="text" id="nome" placeholder="Digite seu nome">
+    <button onclick="mostrarNome()">Mostrar nome</button>
+    <p id="resultado"></p>
+    <h1>Voçe é de maior?</h1>
+    <input type="number" id="idade" placeholder="Digite a idade">
+    <button onclick="verificarIdade()">Verificar</button>
+    <p id="resultado1"></p> 
+    <h1>Imagens de um futuro melhor</h1>
+    <img id="imagem" src="img/comuna.jpg" width="250">
+    <button onclick="trocarImagem()">Trocar imagem</button>
+    <h1>Esconde esconde</h1>
+    <p id="texto">Duvido voce clicar aqui</p>
+    <button onclick="esconderTexto()">Esconder</button>
+    <button onclick="mostrarTexto()">Mostrar</button>
+    <h1>Criando novo paragrafo</h1>
+    <div id="area"></div>
+    <button onclick="criarParagrafo()">Criar paragrafo</button>
+    <h1>Removendo elementos</h1>
+    <p id="aviso">Este teto sera removido.</p>
+    <button onclick="removerAviso()">Remover</button>
+
+    <h1>Calculadora de imc</h1>
+<label>Peso:</label>
+    <input type="number" id="peso" placeholder="Ex: 70">
+
+    <br><br>
+
+    <label>Altura:</label>
+    <input type="number" id="altura" placeholder="Ex: 1.75" step="0.01">
+
+    <br><br>
+
+    <button onclick="calcularIMC()">Calcular</button>
+
+    <p id="resultadoimc"></p>
+
+
+    <h1>Lista</h1>
+    <input type="text" id="tarefa" placeholder="Digite uma tarefa">
+    <button onclick="adicionarTarefa()">Adicionar</button>
+    <ul id="lista"></ul> 
+
+
+
+
+
+
+ 
